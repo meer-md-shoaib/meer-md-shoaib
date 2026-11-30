@@ -15,6 +15,13 @@ I'm **Meer Mohammed Shoaib**, a Computer Science Engineering student who enjoys 
 ![](https://github-readme-stats.shion.dev/api?username=meer-md-shoaib&theme=shadow_green&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=meer-md-shoaib&theme=shadow_green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+## 🏙️ 3D Contribution Skyline:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg">
+  <img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Skyline" />
+</picture>
+
 
 
 ### ✍️ Random Dev Quote
